@@ -1,8 +1,8 @@
-## :rocket: Devops and Fullstack web developer :rocket:
+##  ☁️ Cloud Platform Engineer
 
-* :fire: :fire::fire: **GCP, terraform, terramate, kubernetes, k9s** :fire::fire::fire:
-* :rainbow: Working on CI/CD automation, monitoring and alerting, Mysql Replication, micro services,...
-* :fire_engine: Using Ansible, Docker, Swarm, gitlab, RabbitMQ, ELK, Grafana, Prometheus, Symfony, API, graphQL, NodeJs and VueJS.
+* **AWS, GCP, terraform/terragrunt, kubernetes, Crossplane, Python**
+* Working on CI/CD automation, monitoring and alerting, Mysql Replication, micro services,...
+* Using Ansible, Docker, Swarm, gitlab, RabbitMQ, ELK, Grafana, Prometheus, Symfony, API, graphQL, NodeJs and VueJS.
 * :fr: France > Drôme > Valence
 * :turtle: INSA Lyon Engineer
 
