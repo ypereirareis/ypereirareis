@@ -1,4 +1,4 @@
-##  ☁️ Cloud Platform Engineer
+##  ☁️ Cloud Platform Engineer (Staff, Hands On)
 
 * AWS, GCP, terraform, [terragrunt](https://terragrunt.com/), [Crossplane](https://www.crossplane.io/), kubernetes, helm, ArgoCD, Python.
 * I build and run **internal platforms** that let product teams ship safely and fast.
